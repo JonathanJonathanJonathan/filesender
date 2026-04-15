@@ -562,7 +562,7 @@ $config = [
      */
 
     'module.enable' => [
-        'exampleauth' => true,
+        'exampleauth' => false,
         'core' => true,
         'admin' => true,
         'saml' => true,

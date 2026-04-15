@@ -131,10 +131,10 @@ $config['auth_sp_saml_uid_attribute'] = 'uid';
 //$config['auth_sp_saml_admin_entitlement'] = 'urn:x-geant:eduteams.org:filesender:admin';
 //
 // // Get path  attribute from authentication service
-$config['auth_sp_saml_authentication_source'] = 'example-sp';
+$config['auth_sp_saml_authentication_source'] = 'default-sp';
 
-// If you want to use hard coded user/pass in /opt/filesender/simplesaml/config/authsources.php for testing.
-//$config['auth_sp_saml_authentication_source'] = 'example-static';
+// If you want to use local test IdP/users for development only (not recommended for production).
+//$config['auth_sp_saml_authentication_source'] = 'example-sp';
 
 // --------------------------------------------------
 //    TeraSender high speed upload module
